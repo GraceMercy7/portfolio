@@ -3,19 +3,14 @@
 
 
 
-
-
-
 import React from "react";
-import Tilt from "react-parallax-tilt"; // ✅ Updated import
+import Tilt from "react-parallax-tilt";
 import { motion } from "framer-motion";
 
 import { styles } from "../styles";
 import { services } from "../constants";
 import { SectionWrapper } from "../hoc";
 import { fadeIn, textVariant } from "../utils/motion";
-
-// ✅ Import your image
 import profileImage from "../assets/profile.jpg";
 
 const ServiceCard = ({ index, title, icon }) => (
@@ -60,12 +55,13 @@ const About = () => {
             variants={fadeIn("", "", 0.1, 1)}
             className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]"
           >
-            I'm a skilled software developer with experience in TypeScript and
-            JavaScript, and expertise in frameworks like React, Vue, Angular,
-            Node.js, and Three.js. I'm a quick learner and collaborate closely
-            with clients to create efficient, scalable, and user-friendly
-            solutions that solve real-world problems. Let's work together to
-            bring your ideas to life!
+            I'm a passionate <span className="text-[#915EFF] font-semibold">Full Stack Developer</span> with expertise in building end-to-end web solutions. 
+            Proficient in <span className="text-white">TypeScript</span> and <span className="text-white">JavaScript</span>, I specialize in modern frameworks 
+            like <span className="text-white">React</span>, <span className="text-white">Next.js</span>, <span className="text-white">Vue.js</span>, 
+            <span className="text-white"> Node.js</span>, and <span className="text-white">Three.js</span>. 
+            I excel at creating efficient, scalable, and user-friendly applications that solve real-world problems. 
+            With a keen eye for performance optimization and a passion for clean code, I collaborate closely with teams 
+            to transform ideas into exceptional digital experiences. Let's build something amazing together!
           </motion.p>
         </div>
 
@@ -74,11 +70,14 @@ const About = () => {
           variants={fadeIn("left", "spring", 0.5, 0.75)}
           className="flex justify-center md:justify-end flex-1"
         >
-          <img
-            src={profileImage}
-            alt="Profile"
-            className="w-[280px] h-[280px] rounded-2xl object-cover shadow-lg hover:scale-105 transition-transform duration-300"
-          />
+          <div className="relative group">
+            <div className="absolute -inset-1 bg-gradient-to-r from-[#915EFF] via-[#00cea8] to-[#bf61ff] rounded-3xl blur opacity-75 group-hover:opacity-100 transition duration-1000 group-hover:duration-200 animate-pulse"></div>
+            <img
+              src={profileImage}
+              alt="Profile"
+              className="relative w-[300px] h-[300px] rounded-3xl object-cover shadow-2xl border-4 border-[#915EFF]/20 group-hover:scale-105 transition-all duration-500 group-hover:border-[#915EFF]/50"
+            />
+          </div>
         </motion.div>
       </div>
 

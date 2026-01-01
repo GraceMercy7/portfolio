@@ -126,6 +126,30 @@
   transform: translateZ(0);
 }
 
+/* Smooth transitions for interactive elements */
+* {
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Enhanced shadow effects */
+.shadow-card {
+  box-shadow: 0 10px 30px rgba(145, 94, 255, 0.2);
+}
+
+.shadow-card:hover {
+  box-shadow: 0 20px 40px rgba(145, 94, 255, 0.4);
+}
+
+/* Profile image glow effect */
+@keyframes profileGlow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(145, 94, 255, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(145, 94, 255, 0.6);
+  }
+}
+
 @keyframes mulShdSpin {
   0%,
   100% {
